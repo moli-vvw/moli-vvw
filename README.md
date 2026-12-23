@@ -1,12 +1,4 @@
-<!--
-  moli-vvw · 墨璃 · profile save file
-  skin    : GitSkins seal-ink-scroll (Seal Ink Monograph)  — https://github.com/Furina-he/gitskins
-  arena   : Contriboom contribution animation              — https://github.com/ststyin/Contriboom
-  build   : python scripts/build_profile_skin.py           (hero / sections / buttons)
-  refresh : .github/workflows/gitskins-widgets.yml         (telemetry, every 6h)
-            .github/workflows/contriboom.yml              (arena, daily 00:23 UTC)
--->
-
+<!-- moli-vvw · 墨璃 | skin: GitSkins seal-ink-scroll | arena: Contriboom | build: python scripts/build_profile_skin.py -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
@@ -42,8 +34,6 @@
   </picture></a>
 </p>
 
-贡献日历在这里被做成一个循环关卡：机器人巡场 → 炸弹炸掉当天贡献方块 → 自动重建 → 重播。
-浅色读作暖纸砖红，深色读作青碧水墨，跟随系统主题切换；每天 **08:23 CST** 按最新贡献重新渲染，点开图片可以单独播放。
 
 ---
 
@@ -64,8 +54,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live-recent-activity-dark.svg"><img src="./assets/live-recent-activity-light.svg" alt="Recent activity" width="49%"></picture>
 </p>
 
-全部是仓库里的静态 SVG —— 没有第三方统计服务，不会 503，也没有脚本。
-数字由 GitHub Actions 每 6 小时自查一次，浅色/深色跟随系统主题。
 
 ---
 

@@ -39,7 +39,7 @@ jobs:
           range: "4"
           seed: "42"
 
-      # Dark pairing: deep navy / ice-blue tiles for GitHub's dark theme.
+      # Dark pairing: deep teal / ice-cyan tiles matching the ink-stone secondary tone.
       - name: Render arena (dark)
         id: dark
         uses: ststyin/Contriboom@v1.0.0
@@ -47,7 +47,7 @@ jobs:
           username: ${{ github.repository_owner }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           output-dir: images/contriboom/dark
-          theme: nord
+          theme: ocean
           mode: preview
           max-bombs: "6"
           block-damage: fade

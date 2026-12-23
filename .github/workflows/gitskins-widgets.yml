@@ -27,7 +27,7 @@ jobs:
         run: |
           python scripts/generate_live_widgets.py \
             --username "${{ github.repository_owner }}" \
-            --theme "pixel-rpg-hud" \
+            --theme "seal-ink-scroll" \
             --widgets "github-stats:2,coding-rhythm:2,commit-streak:2,recent-activity:2" \
             --city "Shanghai" \
             --tz-offset "8" \

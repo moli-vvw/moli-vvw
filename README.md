@@ -1,7 +1,7 @@
 <!--
-  moli-vvw · profile save file
-  skin    : GitSkins pixel-rpg-hud (16-bit Pixel RPG HUD)  — https://github.com/Furina-he/gitskins
-  arena   : Contriboom contribution animation             — https://github.com/ststyin/Contriboom
+  moli-vvw · 墨璃 · profile save file
+  skin    : GitSkins seal-ink-scroll (Seal Ink Monograph)  — https://github.com/Furina-he/gitskins
+  arena   : Contriboom contribution animation              — https://github.com/ststyin/Contriboom
   build   : python scripts/build_profile_skin.py           (hero / sections / buttons)
   refresh : .github/workflows/gitskins-widgets.yml         (telemetry, every 6h)
             .github/workflows/contriboom.yml              (arena, daily 00:23 UTC)
@@ -10,7 +10,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" alt="moli-vvw — 16-bit pixel RPG player card" width="100%">
+    <img src="./assets/hero-light.svg" alt="墨璃 · moli-vvw — seal ink monograph profile" width="100%">
   </picture>
 </p>
 
@@ -22,35 +22,35 @@
 
 ---
 
-刚建号的存档：仓库还在搭，先把门面立起来。想聊点什么，开个 Issue 就行。
+一个刚开封的存档。把这里当宣纸用：一边写码，一边落墨。
 
-> New save file — repos still loading. Issues are open if you want to say hi.
+> New save file. Coding on one side, inking the other — issues are open if you want to say hi.
 
 ---
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-arena-dark.svg">
-    <img src="./assets/sec-arena-light.svg" alt="XP Ledger · Contribution Arena" width="100%">
+    <img src="./assets/sec-arena-light.svg" alt="FOLIO I · Contribution Arena" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <a href="images/contriboom/light/game.svg"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./images/contriboom/dark/game.svg">
-    <img src="./images/contriboom/light/game.svg" alt="贡献日历被做成像素竞技场：机器人布点、方块被炸掉、再重建复原" width="100%">
+    <img src="./images/contriboom/light/game.svg" alt="贡献日历被做成循环关卡：巡场、炸掉方块、再重建" width="100%">
   </picture></a>
 </p>
 
 贡献日历在这里被做成一个循环关卡：机器人巡场 → 炸弹炸掉当天贡献方块 → 自动重建 → 重播。
-每天 **08:23 CST** 按最新贡献重新渲染，点开图片可以单独播放或重启动画。
+浅色读作暖纸砖红，深色读作青碧水墨，跟随系统主题切换；每天 **08:23 CST** 按最新贡献重新渲染，点开图片可以单独播放。
 
 ---
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-live-dark.svg">
-    <img src="./assets/sec-live-light.svg" alt="Telemetry · Player Telemetry" width="100%">
+    <img src="./assets/sec-live-light.svg" alt="FOLIO II · Player Telemetry" width="100%">
   </picture>
 </p>
 
@@ -64,8 +64,8 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live-recent-activity-dark.svg"><img src="./assets/live-recent-activity-light.svg" alt="Recent activity" width="49%"></picture>
 </p>
 
-所有图片都是仓库里的静态 SVG —— 没有第三方统计服务，不会 503，也没有脚本。
-数字来自 GitHub Actions 每 6 小时的自查，浅色/深色跟随系统主题切换。
+全部是仓库里的静态 SVG —— 没有第三方统计服务，不会 503，也没有脚本。
+数字由 GitHub Actions 每 6 小时自查一次，浅色/深色跟随系统主题。
 
 ---
 

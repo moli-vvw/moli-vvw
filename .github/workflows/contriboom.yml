@@ -71,4 +71,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore(arena): re-render contribution animation"
-          git push
+
+          # The telemetry workflow also pushes to this branch, so rebase before pushing.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${{ github.ref_name }}" && git push; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} failed, retrying..."
+            sleep 10
+          done
+          echo "could not push refreshed arena" >&2
+          exit 1

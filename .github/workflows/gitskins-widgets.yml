@@ -43,4 +43,14 @@ jobs:
             exit 0
           fi
           git commit -m "chore(telemetry): refresh live profile widgets"
-          git push
+
+          # The arena workflow also pushes to this branch, so rebase before pushing.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${{ github.ref_name }}" && git push; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} failed, retrying..."
+            sleep 10
+          done
+          echo "could not push refreshed widgets" >&2
+          exit 1

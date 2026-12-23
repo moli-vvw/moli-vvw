@@ -1,0 +1,46 @@
+name: Update player telemetry
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-widgets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render live SVG widgets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/generate_live_widgets.py \
+            --username "${{ github.repository_owner }}" \
+            --theme "pixel-rpg-hud" \
+            --widgets "github-stats:2,coding-rhythm:2,commit-streak:2,recent-activity:2" \
+            --city "Shanghai" \
+            --tz-offset "8" \
+            --out-dir "assets"
+
+      - name: Commit refreshed widgets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-*.svg
+          if git diff --cached --quiet; then
+            echo "Telemetry unchanged."
+            exit 0
+          fi
+          git commit -m "chore(telemetry): refresh live profile widgets"
+          git push
